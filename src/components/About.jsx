@@ -11,7 +11,7 @@ const About = () => {
           Men Backend va Frontend dasturchisiman hozir Frontendda sayt yaratayapman
         </p>
         <p className="text-lg text-gray-400">
-        Men Backend va Frontend dasturchisiman hozir Frontendda sayt yaratayapman
+          Bu bo'limda o'zingiz haqingizda batafsil ma'lumot berishingiz mumkin.
         </p>
       </div>
     </section>
